@@ -9,5 +9,5 @@ class Student:
         print("Roll Number:", self.roll_no)
 
 
-s1 = Student("Nitish",102)
+s1 = Student("Swayam",131)
 s1.display()
